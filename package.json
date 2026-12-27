@@ -1,0 +1,13 @@
+{
+  "name": "test-metrics-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A QA metrics dashboard built from real JUnit XML of repeated runs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "collect": "node scripts/collect.mjs",
+    "report": "node scripts/report.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
