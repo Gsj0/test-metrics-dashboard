@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Test metrics: 20 runs</title>
+<style>
+  body { font: 15px/1.5 -apple-system, system-ui, sans-serif; margin: 2rem auto; max-width: 860px; color: #1b1b1b; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.05rem; margin-top: 2rem; }
+  .cards { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .card { border: 1px solid #ddd; border-radius: 8px; padding: .8rem 1rem; min-width: 130px; }
+  .card b { display: block; font-size: 1.5rem; }
+  table { border-collapse: collapse; width: 100%; margin-top: .6rem; }
+  th, td { text-align: left; border-bottom: 1px solid #eee; padding: .35rem .5rem; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.flaky td:last-child { color: #9a5b00; font-weight: 600; }
+  tr.bad td:last-child { color: #a11; font-weight: 600; }
+  .note { color: #555; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Test metrics over 20 runs</h1>
+<p class="note">Generated from the JUnit XML of 20 real runs of the suite in <code>suite/</code>. No external service is called.</p>
+<div class="cards">
+  <div class="card"><b>99.5%</b>pass rate</div>
+  <div class="card"><b>220</b>test results</div>
+  <div class="card"><b>1</b>failures</div>
+  <div class="card"><b>1</b>flaky tests</div>
+  <div class="card"><b>45.8%</b>of runtime in one test</div>
+</div>
+<h2>Per test</h2>
+<table>
+  <thead><tr><th>test</th><th>pass</th><th>fail</th><th>time</th><th>status</th></tr></thead>
+  <tbody>
+    <tr class="flaky">
+      <td>the reader finds the shared export</td>
+      <td class="num">19</td>
+      <td class="num">1</td>
+      <td class="num">11 ms</td>
+      <td>flaky</td>
+    </tr>
+    <tr class="">
+      <td>a bulk import validates 40000 records</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">676 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>the debounce collapses repeated calls</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">608 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>the debounce timer fires inside the window</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">111 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>search finds a record by prefix</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">18 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>a cart rejects a negative quantity</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">14 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>the writer publishes the shared export</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">13 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>an order total is the sum of its items</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">11 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>a cart keeps line order</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">9 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>an empty order totals zero</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">2 ms</td>
+      <td>stable</td>
+    </tr>
+    <tr class="">
+      <td>search returns nothing for an unknown prefix</td>
+      <td class="num">20</td>
+      <td class="num">0</td>
+      <td class="num">2 ms</td>
+      <td>stable</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Pass rate per run</h2>
+<table>
+  <thead><tr><th>run</th><th>total</th><th>failed</th><th>pass rate</th></tr></thead>
+  <tbody><tr><td>1</td><td class="num">11</td><td class="num">1</td><td class="num">90.9%</td></tr><tr><td>2</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>3</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>4</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>5</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>6</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>7</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>8</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>9</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>10</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>11</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>12</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>13</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>14</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>15</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>16</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>17</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>18</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>19</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr><tr><td>20</td><td class="num">11</td><td class="num">0</td><td class="num">100.0%</td></tr>
+  </tbody>
+</table>
+</body>
+</html>
