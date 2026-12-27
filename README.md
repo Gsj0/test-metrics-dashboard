@@ -58,3 +58,6 @@ node scripts/report.mjs   # writes results/metrics.md and results/dashboard.html
 
 - Repository: https://github.com/Gsj0/test-metrics-dashboard
 - Tags: #QA #Testing #Metrics #JUnit
+- Write-up: https://dev.to/usifz/a-995-pass-rate-hid-one-flake-and-a-test-that-eats-half-the-suite-1j5j
+- Bluesky: https://bsky.app/profile/usifz.bsky.social/post/3n5ngz4fg4k2h
+- X post: pending (X is quiet this week)
